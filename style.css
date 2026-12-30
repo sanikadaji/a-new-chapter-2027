@@ -1,0 +1,509 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #100d2b, #302052, #5b285e);
+    font-family: Georgia, serif;
+    color: white;
+}
+
+.welcome-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 55px;
+    color: #f8c5ed;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 85px;
+    color: #e9a9ed;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 30px;
+    border: 1px solid pink;
+    border-radius: 30px;
+    background: #713b78;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* Relationship Selection Screen */
+
+.choice-screen {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.choice-screen h1 {
+    color: #f8c5ed;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.choice-screen p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.relationship-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 550px;
+}
+
+.relationship-list button {
+    background: #b995d6;
+    color: white;
+    border: 1px solid #f5d8fa;
+    border-radius: 25px;
+    padding: 15px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.relationship-list button:hover {
+    background: #e6a8d5;
+    transform: scale(1.05);
+}
+
+/* Name Entry Screen */
+
+.name-screen {
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.name-screen h1 {
+    color: #f8c5ed;
+    font-size: 40px;
+}
+
+.name-screen p {
+    color: white;
+    font-size: 18px;
+}
+
+.name-screen input {
+    padding: 15px;
+    width: 260px;
+    border: 1px solid #e6b9ed;
+    border-radius: 25px;
+    margin: 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.name-screen button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #b995d6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* Final Greeting Card Screen */
+
+.greeting-screen {
+    min-height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.greeting-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px 25px;
+    border: 1px solid #e6b9ed;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 30px rgba(230, 169, 237, 0.25);
+}
+
+.greeting-card h2 {
+    font-size: 32px;
+    color: #f8c5ed;
+    margin-bottom: 25px;
+}
+
+.greeting-card h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.greeting-card p {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #f5dff5;
+    margin-bottom: 25px;
+}
+
+.greeting-card h3 {
+    color: #f8c5ed;
+    margin-bottom: 25px;
+}
+
+.greeting-card button {
+    display: block;
+    width: 100%;
+    margin: 12px auto;
+    padding: 14px;
+    border: 1px solid #f5d8fa;
+    border-radius: 25px;
+    background: #713b78;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+/* Wish Selection Screen */
+
+.wish-screen {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.wish-screen h1 {
+    color: #f8c5ed;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.wish-screen p {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.wish-screen button {
+    width: 260px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #f5d8fa;
+    border-radius: 30px;
+    background: #713b78;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.wish-screen button:hover {
+    background: #b995d6;
+}
+/* Premium Greeting Card Design */
+
+.greeting-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #211438,
+        #482653,
+        #713b78
+    );
+    border: 2px solid #e9b5ee;
+    border-radius: 28px;
+    padding: 45px 25px;
+    box-shadow:
+        0 0 20px rgba(248, 197, 237, 0.3),
+        0 0 45px rgba(185, 149, 214, 0.2);
+}
+
+.greeting-card::before {
+    content: "✦  ✧  ✦  ✧  ✦";
+    display: block;
+    color: #f8c5ed;
+    font-size: 22px;
+    letter-spacing: 12px;
+    margin-bottom: 25px;
+}
+
+.greeting-card::after {
+    content: "✧  ✦  ✧  ✦  ✧";
+    display: block;
+    color: #f8c5ed;
+    font-size: 20px;
+    letter-spacing: 10px;
+    margin-top: 25px;
+}
+
+.greeting-card h1 {
+    text-shadow: 0 0 15px rgba(248, 197, 237, 0.6);
+}
+
+.greeting-card h2 {
+    text-shadow: 0 0 12px rgba(248, 197, 237, 0.5);
+}
+
+.greeting-card button:hover {
+    background: #b995d6;
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+/* New Year Floating Stars */
+
+body::before {
+    content: "✦     ✧       ✦       ✧";
+    position: fixed;
+    top: 10%;
+    left: 5%;
+    width: 90%;
+    color: #f8c5ed;
+    font-size: 25px;
+    letter-spacing: 25px;
+    opacity: 0.7;
+    pointer-events: none;
+    animation: sparkle 3s infinite alternate;
+}
+
+@keyframes sparkle {
+    from {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0.9;
+        transform: translateY(15px);
+    }
+}
+/* Greeting Card Entrance Animation */
+
+.greeting-screen {
+    animation: fadeIn 0.8s ease;
+}
+
+.greeting-card {
+    animation: cardAppear 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+.footer-text {
+    margin-top: 45px;
+    font-size: 13px;
+    color: #e6b9ed;
+    opacity: 0.8;
+    letter-spacing: 1px;
+}
+/* New Year Countdown */
+
+.countdown {
+    margin: 15px 0 25px;
+    padding: 15px 25px;
+    border: 1px solid #e6b9ed;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.countdown h3 {
+    color: #f8c5ed;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+#timer {
+    color: white;
+    font-size: 20px;
+    margin: 0;
+}
+/* Mobile Friendly Design */
+
+@media (max-width: 600px) {
+
+    .welcome-screen h1 {
+        font-size: 38px;
+    }
+
+    .welcome-screen h2 {
+        font-size: 65px;
+    }
+
+    .welcome-screen p {
+        font-size: 17px;
+    }
+
+    .choice-screen h1,
+    .name-screen h1,
+    .wish-screen h1 {
+        font-size: 30px;
+    }
+
+    .relationship-list {
+        gap: 10px;
+    }
+
+    .relationship-list button {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .greeting-card {
+        padding: 30px 18px;
+    }
+
+    .greeting-card h1 {
+        font-size: 32px;
+    }
+
+    .greeting-card h2 {
+        font-size: 25px;
+    }
+
+    .greeting-card p {
+        font-size: 17px;
+    }
+
+    .countdown {
+        padding: 12px;
+    }
+
+    #timer {
+        font-size: 16px;
+    }
+}
+/* New Year Fireworks Effect */
+
+.firework {
+    position: fixed;
+    font-size: 25px;
+    pointer-events: none;
+    z-index: 5;
+    animation: fireworkGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes fireworkGlow {
+    0% {
+        opacity: 0.3;
+        transform: scale(0.7);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+}
+#musicButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+    padding: 12px 18px;
+    background: #713b78;
+    border: 1px solid #f8c5ed;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+}
+.welcome-screen button {
+    box-shadow: 0 0 12px #e9a9ed,
+                0 0 25px #b995d6;
+    transition: all 0.3s ease;
+}
+
+.welcome-screen button:hover {
+    background: #b995d6;
+    box-shadow: 0 0 20px #f8c5ed,
+                0 0 40px #e9a9ed;
+    transform: scale(1.07);
+}
+.welcome-screen h1 {
+    animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    from {
+        text-shadow: 0 0 5px #e9a9ed;
+    }
+    to {
+        text-shadow: 0 0 25px #f8c5ed,
+                     0 0 40px #b995d6;
+    }
+}
+.choice-screen,
+.name-screen,
+.wish-screen,
+.greeting-screen {
+    animation: screenFade 0.8s ease;
+}
+
+@keyframes screenFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.name-screen input {
+    transition: all 0.3s ease;
+    box-shadow: 0 0 8px rgba(230, 185, 237, 0.2);
+}
+
+.name-screen input:focus {
+    border: 2px solid #f8c5ed;
+    box-shadow: 0 0 15px #e9a9ed,
+                0 0 25px rgba(248, 197, 237, 0.4);
+}

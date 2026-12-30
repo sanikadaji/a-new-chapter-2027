@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A New Chapter 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="newYearMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" onclick="toggleMusic()">
+    🎵 Play Music
+</button>
+    <div class="firework" style="top:15%; left:15%;">🎆</div>
+<div class="firework" style="top:25%; right:12%;">✨</div>
+<div class="firework" style="bottom:20%; left:10%;">🎇</div>
+<div class="firework" style="bottom:15%; right:15%;">✨</div>
+
+    <div class="welcome-screen" id="welcome">
+        <h1>A New Chapter</h1>
+        <h2>2027 ✨</h2>
+        <p>A little wish, made just for you.</p>
+        <div class="countdown">
+    <h3>New Year Countdown</h3>
+    <p id="timer">Loading...</p>
+</div>
+        <button onclick="showChoices()">Create Your Greeting ♡</button>
+        <p class="footer-text">
+    Made with love for the people who make life special ♡
+</p>
+    </div>
+
+    <div class="choice-screen" id="choices">
+        <button onclick="backToWelcome()">← Back</button>
+        <h1>Who is your wish for? ♡</h1>
+        <p>Choose someone special</p>
+
+        <div class="relationship-list">
+            <button onclick="selectPerson('Best Friend')">Best Friend 💗</button>
+            <button onclick="selectPerson('Friend')">Friend 🌸</button>
+            <button onclick="selectPerson('Mummy')">Mummy 🩷</button>
+            <button onclick="selectPerson('Papa')">Papa 💙</button>
+            <button onclick="selectPerson('Sister')">Sister 🦋</button>
+            <button onclick="selectPerson('Brother')">Brother ⭐</button>
+            <button onclick="selectPerson('Other Family Member')">
+                Other Family Member ✨
+            </button>
+        </div>
+    </div>
+    
+<div class="greeting-screen" id="greetingScreen">
+    <div class="greeting-card">
+
+        <h2>✨ Happy New Year 2027 ✨</h2>
+
+        <h1 id="greetingName">Dear Friend</h1>
+        <p id="relationshipText"></p>
+
+        <p id="greetingMessage">
+            May this year bring you happiness,
+            beautiful memories and endless smiles.
+        </p>
+
+        <h3>With lots of love ♡</h3>
+        <button onclick="goBackToWishes()">← Go Back</button>
+
+        <button onclick="downloadCard()">Download Card ↓</button>
+        <button onclick="copyWish()">Copy Wish ♡</button>
+
+        <button onclick="shareCard()">Share on WhatsApp ♡</button>
+
+        <button onclick="createAnother()">↻ Start a New Greeting</button>
+
+
+    </div>
+</div>
+
+<!-- Wish Selection Screen -->
+
+<div class="wish-screen" id="wishScreen" style="display:none;">
+    <button onclick="backToName()">← Back</button>
+
+    <h1>Choose Your Wish ✨</h1>
+
+    <p>How would you like your greeting?</p>
+
+    <button onclick="surpriseWish()">
+        Surprise Me! 🎁
+    </button>
+
+    <button onclick="chooseWish()">
+        Choose My Wish ♡
+    </button>
+
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+
+
+<div class="name-screen" id="nameScreen" style="display:none;">
+    <button onclick="backToChoices()">← Back</button>
+
+    <h1>A Special Wish ♡</h1>
+
+    <p id="personText">Who is this wish for?</p>
+
+    <input type="text" id="personName"
+           placeholder="Enter their name">
+
+    <button onclick="showWish()">Continue ✨</button>
+
+</div>
+</body>
+</html>
